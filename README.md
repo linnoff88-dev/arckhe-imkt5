@@ -1,4 +1,4 @@
-[![arckhe-imkt5 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imkt5/)
+[![arckhe-imkt5 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imkt5/guia/index.html)
 
 # imkt4
 
