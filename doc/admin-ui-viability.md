@@ -32,7 +32,7 @@ YAML → parse → validaçêo pydantic → escreve. Backend `GET/PUT /config` j
 
 ### Implementaçêo
 
-**Backend** (adicionar ao `imkt5/gateway/api.py`):
+**Backend** (adicionar ao `arckhe-imkt5/gateway/api.py`):
 
 ```python
 from pathlib import Path

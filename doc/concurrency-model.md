@@ -23,7 +23,7 @@ Pedidos chegam → enfileirados em Redis (RQ) ou `InMemoryDispatcher`. O
 cliente recebe `job_id` na hora; nunca bloqueia. Múltiplos pedidos do
 mesmo usuário viram múltiplos jobs com `parent_job_id` correlato.
 
-Implementaçêo: `imkt5/gateway/queue.py`.
+Implementaçêo: `arckhe-imkt5/gateway/queue.py`.
 
 ### Camada 2 — `max_concurrent` por worker (saturaçêo)
 

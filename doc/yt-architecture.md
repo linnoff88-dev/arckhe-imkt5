@@ -20,7 +20,7 @@ implementando a mesma interface.
   YouTube Shorts de canais terceiros (futuros).
 - **3. Diretório (filesystem watcher)** — watcher por polling.
   - `profiles/<tenant>/import/` — arquivos entram pro tenant específico.
-  - `/var/imkt5/import/` **global** — compatibilidade com o comportamento
+  - `/var/arckhe-imkt5/import/` **global** — compatibilidade com o comportamento
     atual do `yt-pub-lives` (inbox compartilhado). Arquivos entram como
     material do tenant "ARCKHÉ" (default configurável); os clips gerados
     se distribuem em sequência entre os `publish_bindings` do tenant
@@ -104,7 +104,7 @@ Regra global: **aprovações default = auto_reviewer** (ver `doc/approval-policy
 ║  ├─ @imkt5bot recebe arquivo          (upload direto)            ║
 ║  ├─ tiktok_scanner (plugin)           (redes sociais)            ║
 ║  ├─ watcher profiles/<t>/import/      (diretório per-tenant)     ║
-║  └─ watcher /var/imkt5/import/        (diretório global)         ║
+║  └─ watcher /var/arckhe-imkt5/import/        (diretório global)         ║
 ║                                                                  ║
 ║                       ↓ sources-import                           ║
 ║                                                                  ║

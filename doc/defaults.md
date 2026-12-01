@@ -19,8 +19,8 @@
 
 | Variável | Default | Onde mora hoje | Pra onde deveria ir |
 |---|---|---|---|
-| `GATEWAY_HOST` | `0.0.0.0` | `.env` + `imkt5/main.py:233` | ficar |
-| `GATEWAY_PORT` | `8080` | `.env` + `imkt5/main.py:234` | ficar |
+| `GATEWAY_HOST` | `0.0.0.0` | `.env` + `arckhe-imkt5/main.py:233` | ficar |
+| `GATEWAY_PORT` | `8080` | `.env` + `arckhe-imkt5/main.py:234` | ficar |
 | `ARCKHÉIMG_URL` (upstream) | `http://localhost:8000` | `.env` + `workers/ARCKHÉimg-adapter/server.py:37` | ficar |
 | `ARCKHÉVOX_URL` (upstream) | `http://localhost:8010` | `.env` + `workers/ARCKHÉvox-adapter/server.py:35` | ficar |
 | `IMKT5_ARCKHÉIMG_ADAPTER_PORT` | `8020` | env + adapter `__main__` | `config/workers.yaml` |
@@ -54,13 +54,13 @@
 
 | Local | Default | Arquivo | ❌ |
 |---|---|---|---|
-| HttpDispatcher request timeout | `600.0s` | `imkt5/gateway/http_dispatcher.py:42` | mover |
-| HttpDispatcher retry quando saturado | `0.5s` | `imkt5/gateway/http_dispatcher.py:43` | mover |
-| HttpDispatcher max_pending | `1000` | `imkt5/gateway/http_dispatcher.py:44` | mover |
-| HttpDispatcher `_select_with_retry` max tentativas | `120` (~60s) | `imkt5/gateway/http_dispatcher.py:121` | mover |
-| CapabilityRegistry probe timeout | `3.0s` | `imkt5/capabilities/registry.py:32` | mover |
-| JobsStore max_size | `500` | `imkt5/gateway/jobs_store.py:33` | mover |
-| Approval default timeout | `1800s` (30min) | `imkt5/types/approvals.py:45` | mover |
+| HttpDispatcher request timeout | `600.0s` | `arckhe-imkt5/gateway/http_dispatcher.py:42` | mover |
+| HttpDispatcher retry quando saturado | `0.5s` | `arckhe-imkt5/gateway/http_dispatcher.py:43` | mover |
+| HttpDispatcher max_pending | `1000` | `arckhe-imkt5/gateway/http_dispatcher.py:44` | mover |
+| HttpDispatcher `_select_with_retry` max tentativas | `120` (~60s) | `arckhe-imkt5/gateway/http_dispatcher.py:121` | mover |
+| CapabilityRegistry probe timeout | `3.0s` | `arckhe-imkt5/capabilities/registry.py:32` | mover |
+| JobsStore max_size | `500` | `arckhe-imkt5/gateway/jobs_store.py:33` | mover |
+| Approval default timeout | `1800s` (30min) | `arckhe-imkt5/types/approvals.py:45` | mover |
 
 ## Categoria E — Per-worker (já em YAML)
 
@@ -73,7 +73,7 @@
 | `timeout_seconds` | `180` | 120 |
 | `local` | `true` | `false` |
 
-Defaults implícitos estêo em `RegisteredWorker` (`imkt5/types/capabilities.py`).
+Defaults implícitos estêo em `RegisteredWorker` (`arckhe-imkt5/types/capabilities.py`).
 
 ## Categoria F — Workers específicos
 
@@ -91,7 +91,7 @@ Defaults implícitos estêo em `RegisteredWorker` (`imkt5/types/capabilities.py`
 
 ## Categoria G — Defaults de payload por capability (UI)
 
-Arquivo: `imkt5/gateway/web_ui.py` — constante `CAP_CONFIG`.
+Arquivo: `arckhe-imkt5/gateway/web_ui.py` — constante `CAP_CONFIG`.
 
 Cada capability tem defaults do **payload** que a UI constrói a partir do texto:
 
@@ -108,7 +108,7 @@ Cada capability tem defaults do **payload** que a UI constrói a partir do texto
 
 ## Categoria H — Tenant / Recipe stubs
 
-Arquivo: `imkt5/main.py` — `StubTenantContext`.
+Arquivo: `arckhe-imkt5/main.py` — `StubTenantContext`.
 
 | Campo | Default do tenant "demo" |
 |---|---|
@@ -178,7 +178,7 @@ storage:
   artifact_root: ./data/artifacts
 ```
 
-E um carregador central em **`imkt5/config.py`**:
+E um carregador central em **`arckhe-imkt5/config.py`**:
 
 ```python
 from imkt5.config import settings

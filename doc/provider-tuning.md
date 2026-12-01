@@ -72,7 +72,7 @@ Ao mudar um modelo, revisar **sempre estas 3 camadas**:
    quando o payload nêo traz.
    - Ex.: `workers/ARCKHÉimg-adapter/server.py` → `ARCKHÉIMG_MODEL` env +
      fallback no código.
-3. **UI defaults** — `imkt5/gateway/web_ui.py` → `CAP_CONFIG`.
+3. **UI defaults** — `arckhe-imkt5/gateway/web_ui.py` → `CAP_CONFIG`.
    - Ex.: `image.generation` → `{model: "flux2-klein", steps: 4, ...}`.
    - Esses viram o payload inicial quando a UI cria um job sem override.
 
@@ -100,6 +100,6 @@ Usar `steps: 15+` nele:
 
 Default correto em todas as camadas:
 - `recipes/carrossel-simples.yaml` → `steps: 4` ✓
-- `imkt5/gateway/web_ui.py` CAP_CONFIG — **verificar/fixar** se ainda tem 15.
+- `arckhe-imkt5/gateway/web_ui.py` CAP_CONFIG — **verificar/fixar** se ainda tem 15.
 
 Referência descoberta em 2026-04-18.

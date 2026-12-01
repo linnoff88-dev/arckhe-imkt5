@@ -27,7 +27,7 @@ if [ -n "${IMKT5_NOTIFY_BOT_TOKEN:-}" ] && [ -n "${IMKT5_NOTIFY_CHAT_ID:-}" ]; t
   TOKEN="$IMKT5_NOTIFY_BOT_TOKEN"
   CHAT="$IMKT5_NOTIFY_CHAT_ID"
 elif [ -f "$(dirname "$0")/../.env" ]; then
-  # prefere o bot dedicado @imkt5bot do proprio imkt5/.env
+  # prefere o bot dedicado @imkt5bot do proprio arckhe-imkt5/.env
   IMKT5_ENV="$(dirname "$0")/../.env"
   TOKEN="$(grep -E '^TELEGRAM_BOT_TOKEN=' "$IMKT5_ENV" | head -1 | cut -d= -f2-)"
   CHAT="$(grep -E '^TELEGRAM_ALLOWED_CHAT_IDS=' "$IMKT5_ENV" | head -1 | cut -d= -f2- | cut -d, -f1)"

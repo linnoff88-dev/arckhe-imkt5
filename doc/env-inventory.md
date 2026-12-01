@@ -71,7 +71,7 @@ um dos dois via `sendMessage` direto.
 
 ## Nota de segurança
 
-- **Nunca commitar** `imkt5/.env`; está no `.gitignore`.
+- **Nunca commitar** `arckhe-imkt5/.env`; está no `.gitignore`.
 - Em produçêo, estas chaves **nêo** vêo em `.env` — migrar para KMS
   (Vault/AWS/gcp-secret-manager) antes do deploy. `.env` é só ambiente
   de desenvolvimento local.
@@ -81,7 +81,7 @@ um dos dois via `sendMessage` direto.
 ## Estratégia de `credentials_ref` para bindings
 
 Tanto `SourceBinding` quanto `PublishBinding` carregam um campo
-`credentials_ref: str` (ver `imkt5/types/bindings.py`). No scaffold
+`credentials_ref: str` (ver `arckhe-imkt5/types/bindings.py`). No scaffold
 atual, o ref é **o nome da variável de ambiente** (ex.:
 `env:YOUTUBE_REFRESH_TOKEN`); na migraçêo pra produçêo, vira o path
 no KMS (ex.: `kms:secrets/tenant-abc/yt-source-xyz`).

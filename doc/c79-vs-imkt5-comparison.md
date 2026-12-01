@@ -391,5 +391,5 @@ novo**. Zero impacto em runs existentes.
 - `cchyperframes/MOTION_PHILOSOPHY.md` — 11 Leis + vocabulário completo
 - `cchyperframes/video-projects/may-shorts-19/` — análogo 9:16 mais próximo
 - `cchyperframes/video-projects/linear-promo-30s/` — análogo multi-surface
-- `imkt5/doc/video-style-study.md` — estudo prévio mkt3 + c79 (70% paridade)
-- `imkt5/workers/ffmpeg-local/server.py:1647` — nosso renderer atual
+- `arckhe-imkt5/doc/video-style-study.md` — estudo prévio mkt3 + c79 (70% paridade)
+- `arckhe-imkt5/workers/ffmpeg-local/server.py:1647` — nosso renderer atual

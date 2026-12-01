@@ -28,8 +28,8 @@ Peças de código reutilizadas vêm de `/home/nmaldaner/projetos/openpcbot/` —
 ## Estrutura
 
 ```
-imkt5/
-├── imkt5/               # pacote Python principal
+arckhe-imkt5/
+├── arckhe-imkt5/               # pacote Python principal
 │   ├── types/           # dataclasses canônicas (IncomingMessage, Job, Tenant, ...)
 │   ├── channels/        # BaseChannel + adapters (a portar de openpcbot)
 │   ├── providers/       # BaseProvider + LLM adapters
@@ -69,11 +69,11 @@ Resumo do mais comum: `flux2-klein` → `steps: 4` (destilado); `SDXL` → `25�
 - Nêo criar stubs vazios de adapter (ex.: `channels/telegram.py` só com `pass`). Adapter é criado quando é portado do projeto fonte, com comportamento real.
 - Nêo introduzir um "default tenant" para simplificar — isso mata multi-tenancy depois.
 - Nêo usar a palavra `chat_id` como sinônimo de `tenant_id`. `chat_id` é do transporte; `tenant_id` é do domínio.
-- Nêo mover workers para dentro do pacote `imkt5/` — eles sêo subprojetos independentes em `workers/`.
+- Nêo mover workers para dentro do pacote `arckhe-imkt5/` — eles sêo subprojetos independentes em `workers/`.
 
 ## Documentos de referência
 
-- `/home/nmaldaner/projetos/imkt5/ANALISE_METODO_E_PROPOSTA.md` — método de análise dos projetos a absorver + arquitetura-alvo em texto.
-- `/home/nmaldaner/projetos/imkt5/doc/architecture.md` — arquitetura canônica detalhada.
-- `/home/nmaldaner/projetos/imkt5/doc/provider-tuning.md` — parâmetros/prompts por modelo (steps, cfg, estilo de prompt).
+- `/home/nmaldaner/projetos/arckhe-imkt5/ANALISE_METODO_E_PROPOSTA.md` — método de análise dos projetos a absorver + arquitetura-alvo em texto.
+- `/home/nmaldaner/projetos/arckhe-imkt5/doc/architecture.md` — arquitetura canônica detalhada.
+- `/home/nmaldaner/projetos/arckhe-imkt5/doc/provider-tuning.md` — parâmetros/prompts por modelo (steps, cfg, estilo de prompt).
 - `/home/nmaldaner/.claude/plans/steady-wobbling-fountain.md` — plano aprovado que originou este scaffold.

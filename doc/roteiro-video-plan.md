@@ -221,11 +221,11 @@ produto standalone.)
   + talking_avatar)
 - `/home/nmaldaner/projetos/skyreelsv3/projetos/INETUSX/` — projeto real
   consumindo o skyreelsv3 hoje
-- `/home/nmaldaner/projetos/imkt5/recipes/campanha-marketing.yaml` —
+- `/home/nmaldaner/projetos/arckhe-imkt5/recipes/campanha-marketing.yaml` —
   referência do padrêo de recipe
-- `/home/nmaldaner/projetos/imkt5/config/workers.yaml` — onde registrar
+- `/home/nmaldaner/projetos/arckhe-imkt5/config/workers.yaml` — onde registrar
   workers novos
-- `/home/nmaldaner/projetos/imkt5/doc/telegram-watcher-plan.md` — mesmo
+- `/home/nmaldaner/projetos/arckhe-imkt5/doc/telegram-watcher-plan.md` — mesmo
   padrêo de "plano parkeado" deste
 
 ## Pick up
