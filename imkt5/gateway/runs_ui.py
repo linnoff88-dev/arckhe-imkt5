@@ -536,7 +536,7 @@ const CAP_DESC = {
   "audio.tts":                 "sintetiza narraçêo (text-to-speech)",
   "audio.dubbing":             "clona voz / dublagem com referência",
   "audio.transcribe":          "transcreve áudio → texto (SRT)",
-  "video.cARCKHÉtic":           "planeja cenas cARCKHÉtográficas (scene_plan)",
+  "video.cinematic":           "planeja cenas cinematográficas (scene_plan)",
   "video.render":              "renderiza vídeo final (ffmpeg: imagens + áudio)",
   "video.plan_from_outline":   "transforma outline educativo em plano de vídeo",
   "video.source_ingest":       "ingere vídeos fonte do YouTube",
@@ -657,7 +657,7 @@ const PRESETS = {
       },
     },
     {
-      name: '🎭 CARCKHÉtic premium (pro)',
+      name: '🎭 Cinematic premium (pro)',
       desc: 'Pro mode com crossfade longo, freeze frames e parallax. Outro 5s.',
       input: {
         video_mode: 'pro', platform: 'instagram_reels', image_count: 5,
@@ -676,7 +676,7 @@ const PRESETS = {
     },
     {
       name: '🎬 Hero film (pro premium)',
-      desc: 'Kinetic + karaoke + parallax depth AI + hold longo. Experiência cARCKHÉ.',
+      desc: 'Kinetic + karaoke + parallax depth AI + hold longo. Experiência cinema.',
       input: {
         video_mode: 'pro', platform: 'tiktok', image_count: 5,
         kinetic_presets: true, use_karaoke: true, use_parallax: true,
@@ -849,7 +849,7 @@ const RECIPE_FIELDS = {
        ['retro_futurism', 'Retro Futurism'],
        ['organic_earth', 'Organic Earth'],
        ['neo_minimal_luxury', 'Neo Minimal Luxury'],
-       ['dark_cARCKHÉtic', 'Dark CARCKHÉtic'],
+       ['dark_cinematic', 'Dark Cinematic'],
        ['warm_lifestyle', 'Warm Lifestyle'],
        ['nature_organic', 'Nature Organic'],
      ],
@@ -949,7 +949,7 @@ const RECIPE_FIELDS = {
     {key: 'freeze_frames', label: 'Freeze frame em revelações', type: 'boolean',
      hint: 'Auto em styles data_viz/editorial/corporate quando cena tem stat. Whisper + emphasis_word pra timing exato.'},
     {key: 'use_parallax', label: 'Parallax nível 1 (fake)', type: 'boolean',
-     hint: 'Blur+unsharp em 3 camadas. Auto ON em styles cARCKHÉtográficos.'},
+     hint: 'Blur+unsharp em 3 camadas. Auto ON em styles cinematográficos.'},
     {key: 'depth_ai', label: 'Parallax nível 2 (Depth-Anything V2)', type: 'boolean',
      hint: 'Opt-in. Tenta depth map real; cai pro nível 1 se modelo nêo instalado.'},
     {key: 'narration_speed', label: 'Narraçêo speed (atempo)', type: 'number',

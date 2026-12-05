@@ -29,7 +29,7 @@ implementaçêo em batch.
   - `energetico`, `bold_pop`, `streetwear_urban` → 1.20x
   - `neon_futurista`, `dark_dramatic` → 1.15x
   - `corporate_clean`, `editorial_documentary`, `data_viz` → 1.10x
-  - `premium_minimal`, `emocional_cARCKHÉtic`, `nature_organic` → 1.0x
+  - `premium_minimal`, `emocional_cinematic`, `nature_organic` → 1.0x
   - `wellness_soft`, `organic_earth` → 0.95–1.0x (lento deliberado)
 - **Override**: campo `narration_speed` no input (run) tem prioridade.
 - **Aplicaçêo**: no `_mix_audio` do `ffmpeg-local`, antes do mix; se
@@ -195,7 +195,7 @@ ativar nível 2 (AI depth map).
 
 ### Quando ativa automaticamente (style-based)
 
-- `dark_dramatic`, `emocional_cARCKHÉtic`, `premium_minimal` →
+- `dark_dramatic`, `emocional_cinematic`, `premium_minimal` →
   `use_parallax: true` default no style.
 - `bold_pop`, `energetico`, `streetwear_urban` → sem parallax (velocidade
   de corte é o motion; parallax seria concorrente visual).

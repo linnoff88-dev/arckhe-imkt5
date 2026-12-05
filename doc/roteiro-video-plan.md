@@ -26,7 +26,7 @@ Investigaçêo revelou que:
 
 O skyreelsv3 resolve nativamente **consistência visual entre cenas**
 (R2V com 1-4 imagens de referência) + **extensêo de vídeo** + **shot
-switching cARCKHÉtográfico** + **talking avatar** — o que seria o "motor"
+switching cinematográfico** + **talking avatar** — o que seria o "motor"
 natural da recipe.
 
 ## Decisêo arquitetural

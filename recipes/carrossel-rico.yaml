@@ -37,7 +37,7 @@ stages:
   # 1) Art director PRIMEIRO — define template + style + mood antes de
   # gerar os prompts de imagem e os textos. Isso faz com que o outline
   # e os bg_prompts fiquem alinhados ao estilo escolhido (ex: style
-  # dark_cARCKHÉtic → bg_prompts pedem "low-key lighting, moody shadows").
+  # dark_cinematic → bg_prompts pedem "low-key lighting, moody shadows").
   # Pula quando user já passou template E style explícitos (nada a decidir).
   - id: art_direction
     requires: design.art_director

@@ -202,7 +202,7 @@ declara capabilities**; receita pede capabilities, nêo worker específico:
 | `copywriter` | `copy.narrative`, `copy.headlines` | `skills/copywriter-agent/` |
 | `ad-designer` | `design.static_ad`, `design.carousel` | `skills/ad-creative-designer/` |
 | `video-quick` | `video.slideshow` | `skills/video-quick/` |
-| `video-pro` | `video.cARCKHÉtic` | `pipeline/worker-video-pro.js` |
+| `video-pro` | `video.cinematic` | `pipeline/worker-video-pro.js` |
 | `platform-instagram` | `platform.instagram` | skill IG |
 | `platform-youtube` | `platform.youtube` | skill YT |
 | `platform-tiktok` | `platform.tiktok` | skill TT |

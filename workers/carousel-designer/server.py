@@ -70,7 +70,7 @@ STYLE_PRESETS: dict[str, dict[str, str]] = {
     "neon_futurista":        {"primary": "#0099FF", "secondary": "#00FF88", "accent": "#FFD700", "background": "#0D0D0D", "text": "#FFFFFF"},
     "warm_lifestyle":        {"primary": "#FF8A4C", "secondary": "#FFD166", "accent": "#EF476F", "background": "#2B1810", "text": "#FFF8E7"},
     "minimal_zen":           {"primary": "#3D3D3D", "secondary": "#7A7A7A", "accent": "#B8860B", "background": "#FAFAF5", "text": "#1A1A1A"},
-    "dark_cARCKHÉtic":        {"primary": "#E8B04B", "secondary": "#C04848", "accent": "#F2EFE9", "background": "#0A0A0A", "text": "#F2EFE9"},
+    "dark_cinematic":        {"primary": "#E8B04B", "secondary": "#C04848", "accent": "#F2EFE9", "background": "#0A0A0A", "text": "#F2EFE9"},
     "pastel_soft":           {"primary": "#FFB3C1", "secondary": "#C8B6FF", "accent": "#B5EAD7", "background": "#FFF5F7", "text": "#3F3D56"},
     "retro_vintage":         {"primary": "#D96C35", "secondary": "#E9C46A", "accent": "#2A9D8F", "background": "#F4EDE4", "text": "#2B2118"},
     "nature_organic":        {"primary": "#588157", "secondary": "#A3B18A", "accent": "#DDA15E", "background": "#283618", "text": "#FEFAE0"},

@@ -19,7 +19,7 @@ SKILL_PATH = Path(__file__).parent / "SKILL.md"
 
 
 STYLE_VISUAL_GUIDANCE = {
-    "dark_cARCKHÉtic":        "low-key lighting, moody shadows, film noir atmosphere, deep blacks, dramatic contrast",
+    "dark_cinematic":        "low-key lighting, moody shadows, film noir atmosphere, deep blacks, dramatic contrast",
     "neon_futurista":        "neon lights, cyberpunk aesthetic, electric blues and magentas, glowing accents, night city",
     "editorial_documentary": "natural light, candid photography, muted earth tones, shallow depth of field, reportage style",
     "corporate_clean":       "bright even lighting, minimalist composition, clean whites and pastels, modern office aesthetic",

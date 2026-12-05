@@ -19,7 +19,7 @@
 | 1 | **Neon Futurista** | tech/IA/startup | #00E5FF + #39FF14 | push-in, parallax-zoom | cut + glitch | synthwave 110-130 BPM |
 | 2 | **Premium Minimal** | luxo, aspiracional | mono (#F2EFE9 + #C9A96E) | drift, subtle breathe | crossfade_long | piano_solo |
 | 3 | **Energético** | fitness, youth | oranges + magentas | hard_zoom | cut | EDM 128+ BPM |
-| 4 | **Emocional CARCKHÉtic** | storytelling | teal + dusty gold | pan_right, ken_burns | crossfade_long | piano_strings |
+| 4 | **Emocional Cinematic** | storytelling | teal + dusty gold | pan_right, ken_burns | crossfade_long | piano_strings |
 | 5 | **Corporate Clean** | B2B, institucional | #2563EB + whites | static | crossfade_short | ambient |
 | 6 | **Streetwear Urban** | gen-Z, casual | duotone neon | hard_zoom | cut | trap |
 | 7 | **Nature Organic** | wellness, sustentabilidade | greens+earthy | pan_right | crossfade_long | folk |
@@ -153,7 +153,7 @@ Repo `github.com/linnoff88-dev/cchyperframes` — engenharia reversa do
 - ✅ **Freeze frame** + zoom em revelações com whisper word-exact
 - ✅ **Parallax fake** nível 1 (blur+unsharp) + depth_ai nível 2 (flag)
 - ✅ **Safe zones por plataforma** (tiktok/reels/shorts)
-- ✅ **Editorial magazine typography** (Playfair + outline 3px + shadow cARCKHÉtic)
+- ✅ **Editorial magazine typography** (Playfair + outline 3px + shadow cinematic)
 - ✅ **Vignette + grain** em pro mode (cchyperframes lei 2 + 10)
 
 ### 3.2 Gaps (o que o mkt3 tem e nós nêo)

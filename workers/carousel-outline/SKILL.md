@@ -45,11 +45,11 @@ Responda APENAS JSON:
       "stat_b": {"number": "39%", "label": "Temem pelo próprio cargo"},
       "question": "Você consegue ver? 🧠",
       "slide_label": "Dados · 2026",
-      "bg_prompt": "dark abstract tech visualization, neural network lines, cARCKHÉtic lighting, depth of field, 8k"
+      "bg_prompt": "dark abstract tech visualization, neural network lines, cinematic lighting, depth of field, 8k"
     },
     ...
   ],
-  "suggested_style": "dark_cARCKHÉtic",
+  "suggested_style": "dark_cinematic",
   "title": "5 verdades sobre IA que ninguém diz"
 }
 ```
@@ -118,7 +118,7 @@ Exemplo:
 - `bg_prompt` **obrigatório** em todos os slides — descreve a imagem de
   fundo em inglês, estilo prompt de Stable Diffusion. Traduza o conceito
   do slide pra uma cena visual (nêo literal). Prefira: fotografia
-  cARCKHÉtográfica, atmosférica, com atmosfera/mood que case com o tema.
+  cinematográfica, atmosférica, com atmosfera/mood que case com o tema.
   Ex.: "minimalist workspace, laptop glowing, warm evening light,
   bokeh, shallow depth of field, editorial photography". Max ~150 chars.
 
@@ -136,5 +136,5 @@ Exemplo:
 Escolha 1 dos 12 presets do carousel-designer que combina com o
 tópico e adicione como `suggested_style`:
 neon_futurista, warm_lifestyle, corporate_clean, bold_pop, minimal_zen,
-dark_cARCKHÉtic, pastel_soft, retro_vintage, nature_organic, urban_street,
+dark_cinematic, pastel_soft, retro_vintage, nature_organic, urban_street,
 luxury_gold, editorial_documentary.
